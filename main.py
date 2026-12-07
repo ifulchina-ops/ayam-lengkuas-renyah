@@ -14,6 +14,7 @@ crumb, two-stage frying, and a hiss-fades doneness cue.
 
 import os
 
+# Entry text: 987 characters, inside the 1-1000 sealed gate.
 RECIPE = (
     "Ayam Goreng Lengkuas - kulit garing, daging empuk "
     "gurih-manis air kelapa, bertabur kremesan lengkuas renyah "
